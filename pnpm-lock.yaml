@@ -595,7 +595,7 @@ importers:
         version: 0.12.0(typescript@5.8.2)(zod@3.24.2)
       basehub:
         specifier: ^8.1.18
-        version: 8.1.18(@babel/runtime@7.26.9)(@types/react@19.0.10)(enquirer@2.4.1)(react@19.0.0)(typescript@5.8.2)
+        version: 8.1.18(@babel/runtime@7.26.10)(@types/react@19.0.10)(enquirer@2.4.1)(react@19.0.0)(typescript@5.8.2)
       react:
         specifier: ^19.0.0
         version: 19.0.0
@@ -1034,8 +1034,8 @@ importers:
         specifier: ^0.6.18
         version: 0.6.18
       '@knocklabs/react':
-        specifier: ^0.5.0
-        version: 0.5.0(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+        specifier: ^0.6.1
+        version: 0.6.1(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       '@t3-oss/env-nextjs':
         specifier: ^0.12.0
         version: 0.12.0(typescript@5.8.2)(zod@3.24.2)
@@ -1937,6 +1937,10 @@ packages:
     resolution: {integrity: sha512-5EVjbTegqN7RSJle6hMWYxO4voo4rI+9krITk+DWR+diJgGrjZjrIBnJhjrHYYQsFgI7j1w1QnrvV7YSKBfYGg==}
     engines: {node: '>=6.9.0'}
 
+  '@babel/runtime@7.26.10':
+    resolution: {integrity: sha512-2WJMeRQPHKSPemqk/awGrAiuFfzBmOIPXKizAsVhWH9YJqLZ0H+HS4c8loHGgW6utJ3E/ejXQUsiGaQy2NZ9Fw==}
+    engines: {node: '>=6.9.0'}
+
   '@babel/runtime@7.26.9':
     resolution: {integrity: sha512-aA63XwOkcl4xxQa3HjPMqOP6LiK0ZDv3mUPYEFXkpHbaFjtGggE1A61FjFzJnB+p7/oy2gA8E+rcBNl/zC1tMg==}
     engines: {node: '>=6.9.0'}
@@ -2783,23 +2787,23 @@ packages:
   '@jridgewell/trace-mapping@0.3.9':
     resolution: {integrity: sha512-3Belt6tdc8bPgAtbcmdtNJlirVoTmEb5e2gC94PnkwEW9jI6CAHUeoG85tjWP5WquqfavoMtMwiG4P926ZKKuQ==}
 
-  '@knocklabs/client@0.11.4':
-    resolution: {integrity: sha512-r4aP7R8R0g6eWudA5SKzyYhJzon3+8fV4l4FC/mD5OJ8byBqj2SMxT/XqPcw+901PvS28mJvbpnHaX9O80wcAg==}
+  '@knocklabs/client@0.13.0':
+    resolution: {integrity: sha512-DY8XUtNfzZKUmhC4N/o/i7YqfAoP1yTv/v+UhgMtvxC0zmtzg/OVGTkdrgIGUlE3SCWXlNXFvgIXO7cnkBi+kg==}
 
   '@knocklabs/node@0.6.18':
     resolution: {integrity: sha512-lLIgFwMuO58nrhEZPfCln5BYamqHIV4uI0r10qDIfKS9s1m7bLBSZL6C9Sr4+1b4jX7KgSjJR9tKX3DicjwTgg==}
     engines: {node: '>=17.5.0'}
 
-  '@knocklabs/react-core@0.4.0':
-    resolution: {integrity: sha512-Z5O0NvYpsYQh9at/439M8xhgv5RGONo9LEh1HLclrilnHgumWXP+6qNeX6vnTZOLJwDzXxjLxwVWmcUOaiXJ6w==}
+  '@knocklabs/react-core@0.5.1':
+    resolution: {integrity: sha512-loXwqwscF9k/snbq4wt6jvjmCG09B3K+K07y92Klr2l4Y5HwIlpDZNtdjxy9TD+gf/7n1ya2wrQbawdxbOwwVw==}
     peerDependencies:
-      react: ^16.11.0 || ^17.0.0 || ^18.0.0
+      react: ^16.11.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
 
-  '@knocklabs/react@0.5.0':
-    resolution: {integrity: sha512-iRylRs/R0Rp4zl+VI9YSoLZ8EcOWexVShGkTrFH3Vtt2+0ljDMCMOaCmQSKzVnihQhPpuIsnyFSY0/PG7buQlA==}
+  '@knocklabs/react@0.6.1':
+    resolution: {integrity: sha512-RYqSO+t957/HT5lQ3/QJzJ5znM8yTMI1aVAJLjfKIXQDvcZiP7be5K53adp1bgqYIYhLx6LEEjyxu3Rrnmijtg==}
     peerDependencies:
-      react: ^16.11.0 || ^17.0.0 || ^18.0.0
-      react-dom: ^16.11.0 || ^17.0.0 || ^18.0.0
+      react: ^16.11.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+      react-dom: ^16.11.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
 
   '@knocklabs/types@0.1.5':
     resolution: {integrity: sha512-Wu/0XsrTKBM2JO2eoazhz6MWpnmm6uCUsozPyg4aeJS7vndtqLPwniW6fzVn1gSrR7upWkWThrv5ZzokZ6BAHQ==}
@@ -4838,29 +4842,23 @@ packages:
     peerDependencies:
       tailwindcss: '>=3.0.0 || insiders || >=4.0.0-alpha.20 || >=4.0.0-beta.1'
 
-  '@telegraph/appearance@0.0.4':
-    resolution: {integrity: sha512-IzpkSfKvGWD4qfCbvnGBdgsAC1wOBO/ClfeHLMP/VrGpA5xc01xJiIsLrcKu8pNF6ydKyoZb0JJ1pKyJvISb9w==}
+  '@telegraph/appearance@0.0.8':
+    resolution: {integrity: sha512-+TOdn8S3gY7Mzeoz/ySDdKMtey+KWaBJ0TQYPQsE9u5hxo4Qci7MYrlQmV+Fj9cvgXkawMNg40IV/uCk9DOnxg==}
     peerDependencies:
-      react: ^18.2.0
-      react-dom: ^18.3.1
+      react: ^18.0.0 || ^19.0.0
+      react-dom: ^18.0.0 || ^19.0.0
 
-  '@telegraph/button@0.0.61':
-    resolution: {integrity: sha512-D5+pYCLa1811ta8p/5Uv9w5sCBkJ5dlWeM5YRIO+Wwx5aZPQhYLKEFKNMqmBTq3vrqXfnFwWunNveNOu5ld/Ew==}
+  '@telegraph/button@0.0.73':
+    resolution: {integrity: sha512-gbED5xzjt1LxQseMzyh7F6SVnSWBO9xLsLI4Fg6SIbY/+EHqDLQy29wNSHURGqujbDiZVUCile995T3S2edUBw==}
     peerDependencies:
-      react: ^18.2.0
-      react-dom: ^18.3.1
+      react: ^18.0.0 || ^19.0.0
+      react-dom: ^18.0.0 || ^19.0.0
 
-  '@telegraph/combobox@0.0.60':
-    resolution: {integrity: sha512-n0d28cNXIEmJYS7x4KxLU74utRri9BQQEO3ymwGD/Etocl8iM5UZDdZByV7qVbpwZJvmUEpAqbTk2D8ziIgPhA==}
+  '@telegraph/combobox@0.0.73':
+    resolution: {integrity: sha512-lGUQnXPFaYQAipSxV3nasze34e1+cITsKxaYjxSVmD6drSx3Pc9ULm3bfzS8hrBxTieb5WnNyjRLkV99jpmPJA==}
     peerDependencies:
-      react: ^18.2.0
-      react-dom: ^18.3.1
-
-  '@telegraph/compose-refs@0.0.2':
-    resolution: {integrity: sha512-2aZNd3z2Wsrbp3XNci3IjJRLjGkGTqvaKY/dSNbnPTfNw4v3KCkRaAUvVUNeYtPpo7jnN/W+zx00iWP0XlJpAw==}
-    peerDependencies:
-      react: ^18.2.0
-      react-dom: ^18.2.0
+      react: ^18.0.0 || ^19.0.0
+      react-dom: ^18.0.0 || ^19.0.0
 
   '@telegraph/compose-refs@0.0.6':
     resolution: {integrity: sha512-ngxLPNb70NAxI7E2/7dBC9JIHV8RSdAPbpRPEEzrQxmZZLLYTGBsloM++nFm8CFptb78ZZ+Y7ZZ9BUrKokpmsQ==}
@@ -4874,23 +4872,17 @@ packages:
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
 
-  '@telegraph/helpers@0.0.7':
-    resolution: {integrity: sha512-wABYNIGIWdy4A3FwgKE+BR7Oz/X0AL93Foopk5udOfou+jo4lKhorOox7MJkcJrbZ/yvHO+8QVmAUTctIdoCQg==}
+  '@telegraph/icon@0.0.47':
+    resolution: {integrity: sha512-JA75QErFmmkWPrVmp8xAUIhBC/pSd23SMogTGL/k/+fp+APYQfGmKrfvzfMTWyZGkNlbEkoFrIMsmNFKnS1vfA==}
     peerDependencies:
-      react: ^18.2.0
-      react-dom: ^18.3.1
+      react: ^18.0.0 || ^19.0.0
+      react-dom: ^18.0.0 || ^19.0.0
 
-  '@telegraph/icon@0.0.40':
-    resolution: {integrity: sha512-GG+kqXx4h4tvQoDImFXjBGitAqz1KQGaQaLvRR6nI6pMUoQTp4ub7H5lwyPODhqY5rn0dUizs2pWsry3j0UmdQ==}
+  '@telegraph/input@0.0.39':
+    resolution: {integrity: sha512-OIH+mYxI7+QQSX3VbMBx5WoH7udoxaEiQKOln5HX1ByzYWzcW0ic3TLKlh69aDa7yRCN7iEt1d8kKLSSvvi60Q==}
     peerDependencies:
-      react: ^18.2.0
-      react-dom: ^18.3.1
-
-  '@telegraph/input@0.0.32':
-    resolution: {integrity: sha512-0MqOLfZ1bcgbHbLqfSF18OvrryPk/YtUtDIVkkO/xPMHaGzOF2eeJUNI6OSYg5db9gqt/Ff5dpMi2TuGzCQaEg==}
-    peerDependencies:
-      react: ^18.2.0
-      react-dom: ^18.3.1
+      react: ^18.0.0 || ^19.0.0
+      react-dom: ^18.0.0 || ^19.0.0
 
   '@telegraph/layout@0.1.13':
     resolution: {integrity: sha512-u9mi5wQTMNAggQg7xrI5HKfrreGmwv4HFJObI6fquKw5HBR4PxiWjeM0KlWhUs798l82b6Hb4D+sa1d49cNVcg==}
@@ -4898,17 +4890,17 @@ packages:
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
 
-  '@telegraph/menu@0.0.45':
-    resolution: {integrity: sha512-RYlTG3mTz+Mk2EC+wgrzDV3dkBql3oTKdZA6Elvs72vwdFOJBSDtddwo5xOyV9B1VE5vDxys+1Z0UY1zWDrvsg==}
+  '@telegraph/menu@0.0.57':
+    resolution: {integrity: sha512-3qOkJIil3/OGRQ/zmXl3Z5RQ3juEYPv7ata3DO3i0IWm/vaTfFTQHkZkd0L/UsE3mxOWYg07BSR6r59OpC5n0g==}
     peerDependencies:
-      react: ^18.2.0
-      react-dom: ^18.3.1
+      react: ^18.0.0 || ^19.0.0
+      react-dom: ^18.0.0 || ^19.0.0
 
-  '@telegraph/motion@0.0.3':
-    resolution: {integrity: sha512-zwHxezO3VYSYz9eoaR7y3OxyuwDx9WoFSE3mTZYPMecayMZiCG8BfQCqTBiVeTJ2R/rbkdPVUnQZNnqmp1wzGA==}
+  '@telegraph/motion@0.0.7':
+    resolution: {integrity: sha512-JDklbBW9fdb/wZhiw4IcKJAboY88jgqkp+3bRsRB3BYhFZBHVq3hXvQ/2HMYvCyMyuO5TMIL7B4Y6cBUZO7h0g==}
     peerDependencies:
-      react: ^18.2.0
-      react-dom: ^18.2.0
+      react: ^18.0.0 || ^19.0.0
+      react-dom: ^18.0.0 || ^19.0.0
 
   '@telegraph/style-engine@0.1.8':
     resolution: {integrity: sha512-Vwc8Gh7yGm11gnU1uJor0waigWP8k8fB75IbNmbwOkrdiBnxf/4L8fB52FfsjLB0tN/7X/eyoAsq5OqJUsX3Pw==}
@@ -4916,22 +4908,22 @@ packages:
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
 
-  '@telegraph/tag@0.0.66':
-    resolution: {integrity: sha512-LYNpNxWl1Z6YgzF34EEOsp2z02Bdfs/GI/dV1PfsldtufnokttIm+ZdU64yNnNVnEdtTvl7UUVuS29/vl2dqbg==}
+  '@telegraph/tag@0.0.78':
+    resolution: {integrity: sha512-nh+FYBOi0GhoGvPIW7okdwr6f2ziUfWnR6hrzEvIIFPTQ5EAETx871NAxsMlqqipmqSGvUvgYYdogXvrwisIVg==}
     peerDependencies:
-      react: ^18.2.0
-      react-dom: ^18.3.1
+      react: ^18.0.0 || ^19.0.0
+      react-dom: ^18.0.0 || ^19.0.0
 
   '@telegraph/tokens@0.0.19':
     resolution: {integrity: sha512-K2r2zwhy7XDiE6z79KTLBQTyx4Mla4IkwrUMOyLfFBDpUDsxu7gZXFDiWgn7lRqFw9VSd1XFordWk5Z2XHsuNQ==}
     peerDependencies:
       react: ^18.0.0 || ^19.0.0
 
-  '@telegraph/tooltip@0.0.34':
-    resolution: {integrity: sha512-gWYDsxzMOeOzob1uLYDPoGqTZ2JbVcvu72ptGIMuACAKz3ZvGGtMeH9SfOD8OB1R8oqsewyKdncyV7UFO9IMIA==}
+  '@telegraph/tooltip@0.0.41':
+    resolution: {integrity: sha512-t6Q7ZvoMyUKGmsLtVyZelPIhHsZ1UsVsIfXIvWGsJyFgl0EOMHULDNDD4Qncoo0F63Ty+0QXkIE7qkQ+50Imrg==}
     peerDependencies:
-      react: ^18.2.0
-      react-dom: ^18.3.1
+      react: ^18.0.0 || ^19.0.0
+      react-dom: ^18.0.0 || ^19.0.0
 
   '@telegraph/typography@0.1.13':
     resolution: {integrity: sha512-/54AnZSliYFLHtsYPNHmHAV504qgoWha5gxdOoNISxY2J0l7Z44QjfkmQ7yJSzi4AXtrt1VnecDUxzqSZb5QgQ==}
@@ -5165,8 +5157,8 @@ packages:
   '@types/node-fetch@2.6.12':
     resolution: {integrity: sha512-8nneRWKCg3rMtF69nLQJnOYUcbafYeFSjqkw3jCRLsqkWFlHaoQrr5mXmofFGOx3DKn7UfmBMyov8ySvLRVldA==}
 
-  '@types/node@18.19.79':
-    resolution: {integrity: sha512-90K8Oayimbctc5zTPHPfZloc/lGVs7f3phUAAMcTgEPtg8kKquGZDERC8K4vkBYkQQh48msiYUslYtxTWvqcAg==}
+  '@types/node@18.19.83':
+    resolution: {integrity: sha512-D69JeR5SfFS5H6FLbUaS0vE4r1dGhmMBbG4Ed6BNS4wkDK8GZjsdCShT5LCN59vOHEUHnFCY9J4aclXlIphMkA==}
 
   '@types/node@22.13.9':
     resolution: {integrity: sha512-acBjXdRJ3A6Pb3tqnw9HZmyR3Fiol3aGxRCK1x3d+6CDAMjl7I649wpSd+yNURCjbOUGu9tqtLKnTGxmK6CyGw==}
@@ -5672,6 +5664,9 @@ packages:
 
   axios@1.8.1:
     resolution: {integrity: sha512-NN+fvwH/kV01dYUQ3PTOZns4LWtWhOFCAhQ/pHb88WQ1hNe5V/dvFwc4VJcDL11LT9xSX0QtsR8sWUuyOuOq7g==}
+
+  axios@1.8.4:
+    resolution: {integrity: sha512-eBSYY4Y68NNlHbHBMdeDmKNtDgXWhQsJcGqzO3iLUM0GraQFSS9cVgPX5I9b3lbdFKyYoAEGAZF1DwhTaljNAw==}
 
   babel-loader@9.2.1:
     resolution: {integrity: sha512-fqe8naHt46e0yIdkjUZYqddSXfej3AHajX+CSO5X7oy0EmPc6o5Xh+RClNoHjnieWz9AW4kZxW9yyFMhVB1QLA==}
@@ -7758,8 +7753,8 @@ packages:
     resolution: {integrity: sha512-o+NO+8WrRiQEE4/7nwRJhN1HWpVmJm511pBHUxPLtp0BUISzlBplORYSmTclCnJvQq2tKu/sgl3xVpkc7ZWuQQ==}
     engines: {node: '>=6'}
 
-  langsmith@0.3.12:
-    resolution: {integrity: sha512-e4qWM27hxEr8GfO6dgXrc3W8La+wxkX1zEtMhxhqS/Th2ujTt5OH7x0uXfXFDqCv9WaC3nquo1Y2s4vpYmLLtg==}
+  langsmith@0.3.14:
+    resolution: {integrity: sha512-MzoxdRkFFV/6140vpP5V2e2fkTG6x/0zIjw77bsRwAXEMjPRTUyDazfXeSyrS5uJvbLgxAXc+MF1h6vPWe6SXQ==}
     peerDependencies:
       openai: '*'
     peerDependenciesMeta:
@@ -8222,6 +8217,10 @@ packages:
 
   mime-db@1.53.0:
     resolution: {integrity: sha512-oHlN/w+3MQ3rba9rqFr6V/ypF10LSkdwUysQL7GkXoTgIWeV+tcXGA852TBxH+gsh8UWoyhR1hKcoMJTuWflpg==}
+    engines: {node: '>= 0.6'}
+
+  mime-db@1.54.0:
+    resolution: {integrity: sha512-aU5EJuIN2WDemCcAp2vFBfp/m4EAhWJnUNSSw0ixs7/kXbd6Pg64EmwJkNdFhB8aWt1sH2CTXrLxo/iAGV3oPQ==}
     engines: {node: '>= 0.6'}
 
   mime-types@2.1.35:
@@ -9073,9 +9072,6 @@ packages:
     engines: {node: '>=18.0.0'}
     hasBin: true
 
-  react-fast-compare@3.2.2:
-    resolution: {integrity: sha512-nsO+KSNgo1SbJqJEYRE9ERzo7YtYbou/OqjSQKxV7jcKox7+usiUVZOAC+XnDOABXggQTno0Y1CpVnuWEc1boQ==}
-
   react-hook-form@7.54.2:
     resolution: {integrity: sha512-eHpAUgUjWbZocoQYUHposymRb4ZP6d0uwUnooL2uOybA9/3tPUvoAKqEWK1WaSiTxxOfTpffNZP7QwlnM3/gEg==}
     engines: {node: '>=18.0.0'}
@@ -9099,19 +9095,6 @@ packages:
 
   react-moveable@0.56.0:
     resolution: {integrity: sha512-FmJNmIOsOA36mdxbrc/huiE4wuXSRlmon/o+/OrfNhSiYYYL0AV5oObtPluEhb2Yr/7EfYWBHTxF5aWAvjg1SA==}
-
-  react-popper-tooltip@4.4.2:
-    resolution: {integrity: sha512-y48r0mpzysRTZAIh8m2kpZ8S1YPNqGtQPDrlXYSGvDS1c1GpG/NUXbsbIdfbhXfmSaRJuTcaT6N1q3CKuHRVbg==}
-    peerDependencies:
-      react: '>=16.6.0'
-      react-dom: '>=16.6.0'
-
-  react-popper@2.3.0:
-    resolution: {integrity: sha512-e1hj8lL3uM+sgSR4Lxzn5h1GxBlpa4CQz0XLF8kx4MDrDRWY0Ena4c97PUeSX9i5W3UAfDP0z0FXCTQkoXUl3Q==}
-    peerDependencies:
-      '@popperjs/core': ^2.0.0
-      react: ^16.8.0 || ^17 || ^18
-      react-dom: ^16.8.0 || ^17 || ^18
 
   react-promise-suspense@0.3.4:
     resolution: {integrity: sha512-I42jl7L3Ze6kZaq+7zXWSunBa3b1on5yfvUW6Eo/3fFOj6dZ5Bqmcd264nJbTK/gn1HjjILAjSwnZbV4RpSaNQ==}
@@ -9894,6 +9877,11 @@ packages:
     peerDependencies:
       react: ^16.11.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
 
+  swr@2.3.3:
+    resolution: {integrity: sha512-dshNvs3ExOqtZ6kJBaAsabhPdHyeY4P2cKwRCniDVifBMoG/SVI7tfLWqPXriVspf2Rg4tPzXJTnwaihIeFw2A==}
+    peerDependencies:
+      react: ^16.11.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+
   symbol-tree@3.2.4:
     resolution: {integrity: sha512-9QNk5KwDF+Bvz+PyObkmSYjI5ksVUYtjW7AU22r2NKcfLJcXp96hkDWU3+XndOsUb+AQ9QhfzfCT2O+CNWT5Tw==}
 
@@ -10492,9 +10480,6 @@ packages:
     resolution: {integrity: sha512-o8qghlI8NZHU1lLPrpi2+Uq7abh4GGPpYANlalzWxyWteJOCsr/P+oPBA49TOLu5FTZO4d3F9MnWJfiMo4BkmA==}
     engines: {node: '>=18'}
 
-  warning@4.0.3:
-    resolution: {integrity: sha512-rpJyN222KWIvHJ/F53XSZv0Zl/accqHR8et1kpaMTD/fLCRxtV8iX8czMzY7sVZupTI3zcUTg8eycS2kNF9l6w==}
-
   watchpack@2.4.2:
     resolution: {integrity: sha512-TnbFSbcOCcDgjZ4piURLCbJ3nJhznVh9kw6F6iokjiFPl8ONxe9A6nMDVXDiNbrSfLILs6vB07F7wLBrwPYzJw==}
     engines: {node: '>=10.13.0'}
@@ -10723,15 +10708,26 @@ packages:
     peerDependencies:
       zod: ^3.24.1
 
+  zod-to-json-schema@3.24.5:
+    resolution: {integrity: sha512-/AuWwMP+YqiPbsJx5D6TfgRTc4kTLjsh5SOcd4bLsfUg2RcEXrFMJl1DGgdHy2aCfsIA/cr/1JM0xcB2GZji8g==}
+    peerDependencies:
+      zod: ^3.24.1
+
   zod@3.24.2:
     resolution: {integrity: sha512-lY7CDW43ECgW9u1TcT3IoXHflywfVqDYze4waEz812jR/bZ8FHDsl7pFQoSZTz5N+2NqRXs8GBwnAwo3ZNxqhQ==}
 
-  zustand@3.7.2:
-    resolution: {integrity: sha512-PIJDIZKtokhof+9+60cpockVOq05sJzHCriyvaLBmEJixseQ1a5Kdov6fWZfWOu5SK9c+FhH1jU0tntLxRJYMA==}
+  zustand@4.5.6:
+    resolution: {integrity: sha512-ibr/n1hBzLLj5Y+yUcU7dYw8p6WnIVzdJbnX+1YpaScvZVF2ziugqHs+LAmHw4lWO9c/zRj+K1ncgWDQuthEdQ==}
     engines: {node: '>=12.7.0'}
     peerDependencies:
+      '@types/react': '>=16.8'
+      immer: '>=9.0.6'
       react: '>=16.8'
     peerDependenciesMeta:
+      '@types/react':
+        optional: true
+      immer:
+        optional: true
       react:
         optional: true
 
@@ -11669,6 +11665,10 @@ snapshots:
       core-js-pure: 3.41.0
       regenerator-runtime: 0.14.1
 
+  '@babel/runtime@7.26.10':
+    dependencies:
+      regenerator-runtime: 0.14.1
+
   '@babel/runtime@7.26.9':
     dependencies:
       regenerator-runtime: 0.14.1
@@ -12319,54 +12319,57 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.5.0
 
-  '@knocklabs/client@0.11.4(react@19.0.0)':
+  '@knocklabs/client@0.13.0(@types/react@19.0.10)(react@19.0.0)':
     dependencies:
-      '@babel/runtime': 7.26.9
+      '@babel/runtime': 7.26.10
       '@knocklabs/types': 0.1.5
       '@types/phoenix': 1.6.6
-      axios: 1.8.1
-      axios-retry: 4.5.0(axios@1.8.1)
+      axios: 1.8.4
+      axios-retry: 4.5.0(axios@1.8.4)
       eventemitter2: 6.4.9
       jwt-decode: 4.0.0
       phoenix: 1.7.19
-      zustand: 3.7.2(react@19.0.0)
+      zustand: 4.5.6(@types/react@19.0.10)(react@19.0.0)
     transitivePeerDependencies:
+      - '@types/react'
       - debug
+      - immer
       - react
 
   '@knocklabs/node@0.6.18':
     dependencies:
       jose: 5.10.0
 
-  '@knocklabs/react-core@0.4.0(react@19.0.0)':
+  '@knocklabs/react-core@0.5.1(@types/react@19.0.10)(react@19.0.0)':
     dependencies:
-      '@knocklabs/client': 0.11.4(react@19.0.0)
+      '@knocklabs/client': 0.13.0(@types/react@19.0.10)(react@19.0.0)
       date-fns: 4.1.0
       react: 19.0.0
-      swr: 2.3.2(react@19.0.0)
-      zustand: 3.7.2(react@19.0.0)
+      swr: 2.3.3(react@19.0.0)
+      zustand: 4.5.6(@types/react@19.0.10)(react@19.0.0)
     transitivePeerDependencies:
+      - '@types/react'
       - debug
+      - immer
 
-  '@knocklabs/react@0.5.0(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
+  '@knocklabs/react@0.6.1(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
     dependencies:
-      '@knocklabs/client': 0.11.4(react@19.0.0)
-      '@knocklabs/react-core': 0.4.0(react@19.0.0)
+      '@knocklabs/client': 0.13.0(@types/react@19.0.10)(react@19.0.0)
+      '@knocklabs/react-core': 0.5.1(@types/react@19.0.10)(react@19.0.0)
       '@popperjs/core': 2.11.8
-      '@telegraph/combobox': 0.0.60(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      '@telegraph/icon': 0.0.40(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/combobox': 0.0.73(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/icon': 0.0.47(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       '@telegraph/layout': 0.1.13(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       '@telegraph/typography': 0.1.13(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       lodash.debounce: 4.0.8
       react: 19.0.0
       react-dom: 19.0.0(react@19.0.0)
-      react-popper: 2.3.0(@popperjs/core@2.11.8)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      react-popper-tooltip: 4.4.2(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
     transitivePeerDependencies:
       - '@types/react'
       - '@types/react-dom'
       - babel-plugin-macros
       - debug
+      - immer
 
   '@knocklabs/types@0.1.5': {}
 
@@ -12377,13 +12380,13 @@ snapshots:
       camelcase: 6.3.0
       decamelize: 1.2.0
       js-tiktoken: 1.0.19
-      langsmith: 0.3.12(openai@4.86.1(ws@8.18.1(bufferutil@4.0.9))(zod@3.24.2))
+      langsmith: 0.3.14(openai@4.86.1(ws@8.18.1(bufferutil@4.0.9))(zod@3.24.2))
       mustache: 4.2.0
       p-queue: 6.6.2
       p-retry: 4.6.2
       uuid: 10.0.0
       zod: 3.24.2
-      zod-to-json-schema: 3.24.3(zod@3.24.2)
+      zod-to-json-schema: 3.24.5(zod@3.24.2)
     transitivePeerDependencies:
       - openai
 
@@ -12471,7 +12474,7 @@ snapshots:
       pkce-challenge: 4.1.0
       raw-body: 3.0.0
       zod: 3.24.2
-      zod-to-json-schema: 3.24.3(zod@3.24.2)
+      zod-to-json-schema: 3.24.5(zod@3.24.2)
     transitivePeerDependencies:
       - supports-color
 
@@ -13703,7 +13706,7 @@ snapshots:
 
   '@radix-ui/react-use-callback-ref@1.0.1(@types/react@19.0.10)(react@19.0.0)':
     dependencies:
-      '@babel/runtime': 7.26.9
+      '@babel/runtime': 7.26.10
       react: 19.0.0
     optionalDependencies:
       '@types/react': 19.0.10
@@ -13731,7 +13734,7 @@ snapshots:
 
   '@radix-ui/react-use-escape-keydown@1.0.3(@types/react@19.0.10)(react@19.0.0)':
     dependencies:
-      '@babel/runtime': 7.26.9
+      '@babel/runtime': 7.26.10
       '@radix-ui/react-use-callback-ref': 1.0.1(@types/react@19.0.10)(react@19.0.0)
       react: 19.0.0
     optionalDependencies:
@@ -13746,7 +13749,7 @@ snapshots:
 
   '@radix-ui/react-use-layout-effect@1.0.1(@types/react@19.0.10)(react@19.0.0)':
     dependencies:
-      '@babel/runtime': 7.26.9
+      '@babel/runtime': 7.26.10
       react: 19.0.0
     optionalDependencies:
       '@types/react': 19.0.10
@@ -14709,7 +14712,7 @@ snapshots:
       postcss-selector-parser: 6.0.10
       tailwindcss: 4.0.12
 
-  '@telegraph/appearance@0.0.4(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
+  '@telegraph/appearance@0.0.8(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
     dependencies:
       '@radix-ui/react-slot': 1.1.2(@types/react@19.0.10)(react@19.0.0)
       react: 19.0.0
@@ -14717,10 +14720,10 @@ snapshots:
     transitivePeerDependencies:
       - '@types/react'
 
-  '@telegraph/button@0.0.61(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
+  '@telegraph/button@0.0.73(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
     dependencies:
-      '@telegraph/helpers': 0.0.7(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      '@telegraph/icon': 0.0.40(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/helpers': 0.0.11(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/icon': 0.0.47(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       '@telegraph/layout': 0.1.13(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       '@telegraph/style-engine': 0.1.8(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       '@telegraph/typography': 0.1.13(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
@@ -14730,22 +14733,22 @@ snapshots:
     transitivePeerDependencies:
       - babel-plugin-macros
 
-  '@telegraph/combobox@0.0.60(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
+  '@telegraph/combobox@0.0.73(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
     dependencies:
       '@radix-ui/react-dismissable-layer': 1.1.5(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       '@radix-ui/react-portal': 1.1.4(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       '@radix-ui/react-use-controllable-state': 1.1.0(@types/react@19.0.10)(react@19.0.0)
       '@radix-ui/react-visually-hidden': 1.1.2(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      '@telegraph/button': 0.0.61(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      '@telegraph/compose-refs': 0.0.2(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      '@telegraph/helpers': 0.0.7(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      '@telegraph/icon': 0.0.40(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      '@telegraph/input': 0.0.32(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/button': 0.0.73(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/compose-refs': 0.0.6(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/helpers': 0.0.11(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/icon': 0.0.47(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/input': 0.0.39(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       '@telegraph/layout': 0.1.13(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      '@telegraph/menu': 0.0.45(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      '@telegraph/motion': 0.0.3(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      '@telegraph/tag': 0.0.66(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      '@telegraph/tooltip': 0.0.34(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/menu': 0.0.57(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/motion': 0.0.7(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/tag': 0.0.78(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/tooltip': 0.0.41(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       '@telegraph/typography': 0.1.13(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       react: 19.0.0
       react-dom: 19.0.0(react@19.0.0)
@@ -14753,11 +14756,6 @@ snapshots:
       - '@types/react'
       - '@types/react-dom'
       - babel-plugin-macros
-
-  '@telegraph/compose-refs@0.0.2(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
-    dependencies:
-      react: 19.0.0
-      react-dom: 19.0.0(react@19.0.0)
 
   '@telegraph/compose-refs@0.0.6(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
     dependencies:
@@ -14769,14 +14767,9 @@ snapshots:
       react: 19.0.0
       react-dom: 19.0.0(react@19.0.0)
 
-  '@telegraph/helpers@0.0.7(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
+  '@telegraph/icon@0.0.47(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
     dependencies:
-      react: 19.0.0
-      react-dom: 19.0.0(react@19.0.0)
-
-  '@telegraph/icon@0.0.40(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
-    dependencies:
-      '@telegraph/helpers': 0.0.7(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/helpers': 0.0.11(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       '@telegraph/typography': 0.1.13(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       clsx: 2.1.1
       lucide-react: 0.436.0(react@19.0.0)
@@ -14785,11 +14778,11 @@ snapshots:
     transitivePeerDependencies:
       - babel-plugin-macros
 
-  '@telegraph/input@0.0.32(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
+  '@telegraph/input@0.0.39(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
     dependencies:
       '@radix-ui/react-slot': 1.1.2(@types/react@19.0.10)(react@19.0.0)
-      '@telegraph/compose-refs': 0.0.2(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      '@telegraph/helpers': 0.0.7(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/compose-refs': 0.0.6(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/helpers': 0.0.11(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       '@telegraph/layout': 0.1.13(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       '@telegraph/typography': 0.1.13(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       clsx: 2.1.1
@@ -14810,15 +14803,15 @@ snapshots:
     transitivePeerDependencies:
       - babel-plugin-macros
 
-  '@telegraph/menu@0.0.45(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
+  '@telegraph/menu@0.0.57(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
     dependencies:
       '@radix-ui/react-menu': 2.1.6(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       '@radix-ui/react-use-controllable-state': 1.1.0(@types/react@19.0.10)(react@19.0.0)
-      '@telegraph/button': 0.0.61(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      '@telegraph/helpers': 0.0.7(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      '@telegraph/icon': 0.0.40(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/button': 0.0.73(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/helpers': 0.0.11(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/icon': 0.0.47(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       '@telegraph/layout': 0.1.13(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      '@telegraph/motion': 0.0.3(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/motion': 0.0.7(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       react: 19.0.0
       react-dom: 19.0.0(react@19.0.0)
     transitivePeerDependencies:
@@ -14826,7 +14819,7 @@ snapshots:
       - '@types/react-dom'
       - babel-plugin-macros
 
-  '@telegraph/motion@0.0.3(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
+  '@telegraph/motion@0.0.7(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
     dependencies:
       react: 19.0.0
       react-dom: 19.0.0(react@19.0.0)
@@ -14842,15 +14835,15 @@ snapshots:
     transitivePeerDependencies:
       - babel-plugin-macros
 
-  '@telegraph/tag@0.0.66(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
+  '@telegraph/tag@0.0.78(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
     dependencies:
-      '@telegraph/button': 0.0.61(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      '@telegraph/compose-refs': 0.0.2(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      '@telegraph/helpers': 0.0.7(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      '@telegraph/icon': 0.0.40(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/button': 0.0.73(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/compose-refs': 0.0.6(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/helpers': 0.0.11(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/icon': 0.0.47(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       '@telegraph/layout': 0.1.13(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      '@telegraph/motion': 0.0.3(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      '@telegraph/tooltip': 0.0.34(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/motion': 0.0.7(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/tooltip': 0.0.41(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       '@telegraph/typography': 0.1.13(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       clsx: 2.1.1
       react: 19.0.0
@@ -14864,14 +14857,14 @@ snapshots:
     dependencies:
       react: 19.0.0
 
-  '@telegraph/tooltip@0.0.34(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
+  '@telegraph/tooltip@0.0.41(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
     dependencies:
       '@radix-ui/react-tooltip': 1.1.8(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       '@radix-ui/react-use-controllable-state': 1.1.0(@types/react@19.0.10)(react@19.0.0)
-      '@telegraph/appearance': 0.0.4(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      '@telegraph/helpers': 0.0.7(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/appearance': 0.0.8(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/helpers': 0.0.11(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       '@telegraph/layout': 0.1.13(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      '@telegraph/motion': 0.0.3(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@telegraph/motion': 0.0.7(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       '@telegraph/typography': 0.1.13(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       react: 19.0.0
       react-dom: 19.0.0(react@19.0.0)
@@ -15164,7 +15157,7 @@ snapshots:
       '@types/node': 22.13.9
       form-data: 4.0.2
 
-  '@types/node@18.19.79':
+  '@types/node@18.19.83':
     dependencies:
       undici-types: 5.26.5
 
@@ -15710,12 +15703,20 @@ snapshots:
 
   await-to-js@3.0.0: {}
 
-  axios-retry@4.5.0(axios@1.8.1):
+  axios-retry@4.5.0(axios@1.8.4):
     dependencies:
-      axios: 1.8.1
+      axios: 1.8.4
       is-retry-allowed: 2.2.0
 
   axios@1.8.1:
+    dependencies:
+      follow-redirects: 1.15.9
+      form-data: 4.0.2
+      proxy-from-env: 1.1.0
+    transitivePeerDependencies:
+      - debug
+
+  axios@1.8.4:
     dependencies:
       follow-redirects: 1.15.9
       form-data: 4.0.2
@@ -15770,7 +15771,7 @@ snapshots:
 
   base64id@2.0.0: {}
 
-  basehub@8.1.18(@babel/runtime@7.26.9)(@types/react@19.0.10)(enquirer@2.4.1)(react@19.0.0)(typescript@5.8.2):
+  basehub@8.1.18(@babel/runtime@7.26.10)(@types/react@19.0.10)(enquirer@2.4.1)(react@19.0.0)(typescript@5.8.2):
     dependencies:
       '@basehub/genql': 9.0.0-canary.13(enquirer@2.4.1)
       '@radix-ui/react-slot': 1.1.2(@types/react@19.0.10)(react@19.0.0)
@@ -15788,7 +15789,7 @@ snapshots:
       resolve-pkg: 2.0.0
       server-only: 0.0.1
       shiki: 1.17.7
-      typesense: 1.8.2(@babel/runtime@7.26.9)
+      typesense: 1.8.2(@babel/runtime@7.26.10)
       zod: 3.24.2
     transitivePeerDependencies:
       - '@babel/runtime'
@@ -16546,7 +16547,7 @@ snapshots:
 
   dom-helpers@5.2.1:
     dependencies:
-      '@babel/runtime': 7.26.9
+      '@babel/runtime': 7.26.10
       csstype: 3.1.3
 
   dom-serializer@1.4.1:
@@ -18113,7 +18114,7 @@ snapshots:
 
   kleur@4.1.5: {}
 
-  langsmith@0.3.12(openai@4.86.1(ws@8.18.1(bufferutil@4.0.9))(zod@3.24.2)):
+  langsmith@0.3.14(openai@4.86.1(ws@8.18.1(bufferutil@4.0.9))(zod@3.24.2)):
     dependencies:
       '@types/uuid': 10.0.0
       chalk: 4.1.2
@@ -18523,7 +18524,7 @@ snapshots:
 
   media-query-parser@2.0.2:
     dependencies:
-      '@babel/runtime': 7.26.9
+      '@babel/runtime': 7.26.10
 
   media-typer@1.1.0: {}
 
@@ -18830,13 +18831,15 @@ snapshots:
 
   mime-db@1.53.0: {}
 
+  mime-db@1.54.0: {}
+
   mime-types@2.1.35:
     dependencies:
       mime-db: 1.52.0
 
   mime-types@3.0.0:
     dependencies:
-      mime-db: 1.53.0
+      mime-db: 1.54.0
 
   mimic-fn@2.1.0: {}
 
@@ -19163,7 +19166,7 @@ snapshots:
 
   openai@4.86.1(ws@8.18.1(bufferutil@4.0.9))(zod@3.24.2):
     dependencies:
-      '@types/node': 18.19.79
+      '@types/node': 18.19.83
       '@types/node-fetch': 2.6.12
       abort-controller: 3.0.0
       agentkeepalive: 4.6.0
@@ -19771,8 +19774,6 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  react-fast-compare@3.2.2: {}
-
   react-hook-form@7.54.2(react@19.0.0):
     dependencies:
       react: 19.0.0
@@ -19816,22 +19817,6 @@ snapshots:
       overlap-area: 1.1.0
       react-css-styled: 1.1.9
       react-selecto: 1.26.3
-
-  react-popper-tooltip@4.4.2(react-dom@19.0.0(react@19.0.0))(react@19.0.0):
-    dependencies:
-      '@babel/runtime': 7.26.9
-      '@popperjs/core': 2.11.8
-      react: 19.0.0
-      react-dom: 19.0.0(react@19.0.0)
-      react-popper: 2.3.0(@popperjs/core@2.11.8)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-
-  react-popper@2.3.0(@popperjs/core@2.11.8)(react-dom@19.0.0(react@19.0.0))(react@19.0.0):
-    dependencies:
-      '@popperjs/core': 2.11.8
-      react: 19.0.0
-      react-dom: 19.0.0(react@19.0.0)
-      react-fast-compare: 3.2.2
-      warning: 4.0.3
 
   react-promise-suspense@0.3.4:
     dependencies:
@@ -20020,7 +20005,7 @@ snapshots:
 
   regenerator-transform@0.15.2:
     dependencies:
-      '@babel/runtime': 7.26.9
+      '@babel/runtime': 7.26.10
 
   regex-parser@2.3.1: {}
 
@@ -20865,6 +20850,12 @@ snapshots:
       react: 19.0.0
       use-sync-external-store: 1.4.0(react@19.0.0)
 
+  swr@2.3.3(react@19.0.0):
+    dependencies:
+      dequal: 2.0.3
+      react: 19.0.0
+      use-sync-external-store: 1.4.0(react@19.0.0)
+
   symbol-tree@3.2.4: {}
 
   tailwind-merge@3.0.2: {}
@@ -21163,9 +21154,9 @@ snapshots:
 
   typescript@5.8.2: {}
 
-  typesense@1.8.2(@babel/runtime@7.26.9):
+  typesense@1.8.2(@babel/runtime@7.26.10):
     dependencies:
-      '@babel/runtime': 7.26.9
+      '@babel/runtime': 7.26.10
       axios: 1.8.1
       loglevel: 1.9.2
     transitivePeerDependencies:
@@ -21459,10 +21450,6 @@ snapshots:
     dependencies:
       xml-name-validator: 5.0.0
 
-  warning@4.0.3:
-    dependencies:
-      loose-envify: 1.4.0
-
   watchpack@2.4.2:
     dependencies:
       glob-to-regexp: 0.4.1
@@ -21719,10 +21706,17 @@ snapshots:
     dependencies:
       zod: 3.24.2
 
+  zod-to-json-schema@3.24.5(zod@3.24.2):
+    dependencies:
+      zod: 3.24.2
+
   zod@3.24.2: {}
 
-  zustand@3.7.2(react@19.0.0):
+  zustand@4.5.6(@types/react@19.0.10)(react@19.0.0):
+    dependencies:
+      use-sync-external-store: 1.4.0(react@19.0.0)
     optionalDependencies:
+      '@types/react': 19.0.10
       react: 19.0.0
 
   zwitch@2.0.4: {}
